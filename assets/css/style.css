@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #155EEF;
+    --primary-dark: #1049C7;
+    --primary-light: #EFF6FF;
+
+    --navy: #102A56;
+    --navy-dark: #0B1F40;
+
+    --background: #F4F7FC;
+    --surface: #FFFFFF;
+    --border: #E5EAF2;
+
+    --text-primary: #172B4D;
+    --text-secondary: #64748B;
+
+    --success: #16A36A;
+    --warning: #E99A20;
+    --danger: #DC4545;
+
+    --radius: 12px;
+    --shadow: 0 4px 18px rgba(20, 45, 85, 0.06);
+}
+
+/* GLOBAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--text-primary);
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-primary);
+    font-weight: 700;
+    letter-spacing: -0.4px;
+}
+
+p {
+    color: var(--text-secondary);
+}
+
+/* BUTTON */
+
+.btn {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 9px 16px;
+    transition: 0.2s ease;
+}
+
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+
+/* CARD */
+
+.card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.card-header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    font-weight: 600;
+}
+
+/* TABLE */
+
+.table {
+    color: var(--text-primary);
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.table thead th {
+    background: #F1F5FA;
+    color: #475569;
+    font-weight: 600;
+    border-bottom: 1px solid var(--border);
+    padding: 13px 12px;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 12px;
+    border-color: var(--border);
+}
+
+.table tbody tr:hover {
+    background: #F8FAFF;
+}
+
+/* FORM */
+
+.form-label {
+    color: var(--text-primary);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.form-control,
+.form-select {
+    min-height: 42px;
+    border: 1px solid #D9E1ED;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    padding: 10px 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(21, 94, 239, 0.10);
+}
+
+/* ALERT */
+
+.alert {
+    border: none;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+/* BADGES */
+
+.badge {
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 20px;
+}
+
+/* LINKS */
+
+a {
+    text-decoration: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    body {
+        font-size: 13px;
+    }
+
+    .card {
+        border-radius: 10px;
+    }
+
+    .table {
+        font-size: 12px;
+    }
+
+    .btn {
+        padding: 8px 12px;
+    }
+    .brand,
+.sitara-brand {
+    color: #FFFFFF !important;
+    font-weight: 800;
+}
+
+.brand spa
+/* =================================
+   IDENTITAS NAMA APLIKASI SITARA
+================================= */
+
+.sitara-brand,
+.brand {
+    display: inline-flex;
+    align-items: center;
+    color: #FFFFFF !important;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    text-decoration: none;
+}
+
+.sitara-brand span,
+.brand span {
+    color: #70A5FF !important;
+}
+
+/* Menyamakan tampilan nama aplikasi di sidebar */
+.sitara-sidebar .sitara-brand,
+.sidebar .brand {
+    color: #FFFFFF !important;
+}
+
+/* Mencegah warna berubah saat diarahkan kursor */
+.sitara-brand:hover,
+.brand:hover {
+    color: #FFFFFF !important;
+    text-decoration: none;
+}
+
+.sitara-brand:hover span,
+.brand:hover span {
+    color: #70A5FF !important;
+}
+n,
+.sitara-brand span {
+    color: #70A5FF !important;
+}
+}
